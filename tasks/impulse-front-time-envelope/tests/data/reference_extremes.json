@@ -1,0 +1,410 @@
+{
+ "gen_a_transformer_bushing": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 1035.0617214819863,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 299.65178556265516,
+     "tail_resistance_ohm": 2999.9178462929212,
+     "load_capacitance_nf": 1.201897679697326,
+     "divider_response_time_us": 0.04952559543284831,
+     "firing_delays_us": {
+      "s1": 0.0713411627110948,
+      "s2": 0.11826870531938703,
+      "s3": 0.03234631282974939
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000024584
+   },
+   "upper": {
+    "value": 1071.4495193445066,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 43.53369647799031,
+     "tail_resistance_ohm": 2999.256356736466,
+     "load_capacitance_nf": 1.2037983646566457,
+     "divider_response_time_us": 0.33987372424835494,
+     "firing_delays_us": {
+      "s1": 0.07137286896957414,
+      "s2": 0.11829823978350613,
+      "s3": 0.03238108582470528
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000146797
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 0.2729113699584393,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 43.53369647798962,
+     "tail_resistance_ohm": 2999.2563567364655,
+     "load_capacitance_nf": 1.2037983646566561,
+     "divider_response_time_us": 0.3398737242483549,
+     "firing_delays_us": {
+      "s1": 0.07137286896957241,
+      "s2": 0.11829823978350232,
+      "s3": 0.03238108582470542
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000158166
+   },
+   "upper": {
+    "value": 1.7140571313974169,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 300.7997910666913,
+     "tail_resistance_ohm": 2999.256356736467,
+     "load_capacitance_nf": 1.1979648166083279,
+     "divider_response_time_us": 0.049428256401233606,
+     "firing_delays_us": {
+      "s1": 0.07137286896957255,
+      "s2": 0.11829823978350269,
+      "s3": 0.03238108582470561
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000010373
+   }
+  }
+ },
+ "gen_b_gis_spacer": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 1273.1909686049366,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 249.78000589284886,
+     "tail_resistance_ohm": 2499.701291368858,
+     "load_capacitance_nf": 1.5022416460204369,
+     "divider_response_time_us": 0.11952930363843334,
+     "firing_delays_us": {
+      "s1": 0.15014539439251157,
+      "s2": 0.06425763518872907
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000003595
+   },
+   "upper": {
+    "value": 1308.83621164323,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 84.07360800640467,
+     "tail_resistance_ohm": 2499.3320577378113,
+     "load_capacitance_nf": 1.502755026978802,
+     "divider_response_time_us": 0.3544176788173494,
+     "firing_delays_us": {
+      "s1": 0.15023030368006438,
+      "s2": 0.06431788807184459
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000002174
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 0.7108246841367609,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 84.0736080064045,
+     "tail_resistance_ohm": 2499.3320577378086,
+     "load_capacitance_nf": 1.5027550269788048,
+     "divider_response_time_us": 0.3544176788173501,
+     "firing_delays_us": {
+      "s1": 0.15023030368010667,
+      "s2": 0.06431788807184416
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000024584
+   },
+   "upper": {
+    "value": 1.973491132407431,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 250.99589142339426,
+     "tail_resistance_ohm": 2499.3320577378176,
+     "load_capacitance_nf": 1.4970862770040143,
+     "divider_response_time_us": 0.11916529979014921,
+     "firing_delays_us": {
+      "s1": 0.15023030367939794,
+      "s2": 0.06431788807184279
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000089954
+   }
+  }
+ },
+ "gen_c_cable_termination": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 865.893076178599,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 399.68768755079714,
+     "tail_resistance_ohm": 3998.893395509184,
+     "load_capacitance_nf": 1.001395767129657,
+     "divider_response_time_us": 0.02943917419060757,
+     "firing_delays_us": {
+      "s1": 0.04035982197340687,
+      "s2": 0.09532565939274883,
+      "s3": 0.18141100956739364
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000000327
+   },
+   "upper": {
+    "value": 866.0420578355526,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 400.3676150611004,
+     "tail_resistance_ohm": 4000.914924277794,
+     "load_capacitance_nf": 0.9986676551670433,
+     "divider_response_time_us": 0.030328085189338518,
+     "firing_delays_us": {
+      "s1": 0.03980860265285781,
+      "s2": 0.09480844107782395,
+      "s3": 0.18079256193993498
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000003595
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 1.665244594014517,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 398.87051457293626,
+     "tail_resistance_ohm": 4001.078435482305,
+     "load_capacitance_nf": 1.0019046866278358,
+     "divider_response_time_us": 0.030409147834524714,
+     "firing_delays_us": {
+      "s1": 0.03977774483399543,
+      "s2": 0.09476844167644624,
+      "s3": 0.18077802442806257
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000000753
+   },
+   "upper": {
+    "value": 1.6710512893915401,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 401.2501763155157,
+     "tail_resistance_ohm": 3998.8986030261535,
+     "load_capacitance_nf": 0.9982133965103278,
+     "divider_response_time_us": 0.02929448214408574,
+     "firing_delays_us": {
+      "s1": 0.04044397255083101,
+      "s2": 0.09533297942836783,
+      "s3": 0.1814708913099664
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000000327
+   }
+  }
+ },
+ "gen_d_post_insulator": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 1510.8297581426798,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 179.90675950830231,
+     "tail_resistance_ohm": 2149.595523776615,
+     "load_capacitance_nf": 2.0020449383944667,
+     "divider_response_time_us": 0.07949780831794281,
+     "firing_delays_us": {
+      "s1": 0.02733478210541515,
+      "s2": 0.10936389684987713
+     }
+    },
+    "max_abs_residual_kv": 0.4996999999999616
+   },
+   "upper": {
+    "value": 1557.7457838313778,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 42.20298334758099,
+     "tail_resistance_ohm": 2149.5768611360054,
+     "load_capacitance_nf": 2.0055942817695076,
+     "divider_response_time_us": 0.3378613182425744,
+     "firing_delays_us": {
+      "s1": 0.027341521626336997,
+      "s2": 0.10939764426173655
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000024584
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 0.4850134899738373,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 42.197479434429845,
+     "tail_resistance_ohm": 2150.4351093681375,
+     "load_capacitance_nf": 2.006129387768265,
+     "divider_response_time_us": 0.3378389387127818,
+     "firing_delays_us": {
+      "s1": 0.027341005519156414,
+      "s2": 0.1093957972062384
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000007574
+   },
+   "upper": {
+    "value": 1.910008044687569,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 180.45972328710207,
+     "tail_resistance_ohm": 2149.5768611360077,
+     "load_capacitance_nf": 1.997543958010417,
+     "divider_response_time_us": 0.07933194007893175,
+     "firing_delays_us": {
+      "s1": 0.027341563079905484,
+      "s2": 0.10939764426173613
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000002174
+   }
+  }
+ },
+ "gen_e_surge_arrester": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 1392.2989984832805,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 159.81076820916968,
+     "tail_resistance_ohm": 1799.7010719978575,
+     "load_capacitance_nf": 2.503372180987904,
+     "divider_response_time_us": 0.024492041595659847,
+     "firing_delays_us": {
+      "s1": 0.13340382876213916,
+      "s2": 0.012410615169492363,
+      "s3": 0.07641967453731198
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000005869
+   },
+   "upper": {
+    "value": 1392.5298106065586,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 160.13866152023311,
+     "tail_resistance_ohm": 1800.2982712090354,
+     "load_capacitance_nf": 2.496699718456978,
+     "divider_response_time_us": 0.025732974576883772,
+     "firing_delays_us": {
+      "s1": 0.13240329900765502,
+      "s2": 0.011398609493680115,
+      "s3": 0.07542638459451063
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000248022
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 1.557351731883842,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 159.5760632003601,
+     "tail_resistance_ohm": 1800.5324118879753,
+     "load_capacitance_nf": 2.504223705557679,
+     "divider_response_time_us": 0.025837765951741844,
+     "firing_delays_us": {
+      "s1": 0.13233834674778605,
+      "s2": 0.011364556672953203,
+      "s3": 0.07542465463878145
+     }
+    },
+    "max_abs_residual_kv": 0.499700000000189
+   },
+   "upper": {
+    "value": 1.5616775691238132,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 160.38998849114228,
+     "tail_resistance_ohm": 1799.5622547408077,
+     "load_capacitance_nf": 2.4959537325309182,
+     "divider_response_time_us": 0.02429152726487681,
+     "firing_delays_us": {
+      "s1": 0.13350568622714384,
+      "s2": 0.012492356882065288,
+      "s3": 0.07655696560579327
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000013926
+   }
+  }
+ },
+ "gen_f_instrument_transformer": {
+  "peak_voltage_kv": {
+   "lower": {
+    "value": 780.4922385683966,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 449.1180233992754,
+     "tail_resistance_ohm": 4999.409727925178,
+     "load_capacitance_nf": 0.8017367672321726,
+     "divider_response_time_us": 0.06952448239155193,
+     "firing_delays_us": {
+      "s1": 0.09125758283678549,
+      "s2": 0.16837238385096553
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000037373
+   },
+   "upper": {
+    "value": 803.3377935012821,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 92.11415381129379,
+     "tail_resistance_ohm": 4998.368679019535,
+     "load_capacitance_nf": 0.801661249650741,
+     "divider_response_time_us": 0.3380644977437969,
+     "firing_delays_us": {
+      "s1": 0.09137752104579017,
+      "s2": 0.16839991687782538
+     }
+    },
+    "max_abs_residual_kv": 0.4997000000002174
+   }
+  },
+  "front_time_us": {
+   "lower": {
+    "value": 0.3396917823257795,
+    "seed": "swapped",
+    "model": {
+     "front_resistance_ohm": 92.11415381129288,
+     "tail_resistance_ohm": 4998.368679019501,
+     "load_capacitance_nf": 0.8016612496507403,
+     "divider_response_time_us": 0.3380644977437982,
+     "firing_delays_us": {
+      "s1": 0.09130934239577737,
+      "s2": 0.16839991687782535
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000024584
+   },
+   "upper": {
+    "value": 1.5378083913228222,
+    "seed": "generating",
+    "model": {
+     "front_resistance_ohm": 451.9375679203784,
+     "tail_resistance_ohm": 4998.368679019544,
+     "load_capacitance_nf": 0.7980638233964572,
+     "divider_response_time_us": 0.06921508472212853,
+     "firing_delays_us": {
+      "s1": 0.09130968757691107,
+      "s2": 0.16839991687782552
+     }
+    },
+    "max_abs_residual_kv": 0.49970000000001846
+   }
+  }
+ }
+}

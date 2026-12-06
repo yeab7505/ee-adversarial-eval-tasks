@@ -1,0 +1,105 @@
+{
+  "case_id": "h10",
+  "config": {
+    "case_id": "h10",
+    "f_s": 250000.0,
+    "L": 1.2e-05,
+    "r_L": 0.03,
+    "r_ds": 0.022,
+    "V_D": 0.48,
+    "r_D": 0.025,
+    "C": 6.8e-05,
+    "r_C": 0.045,
+    "R_load": 22.0,
+    "V_in": 12.0,
+    "R_i": 0.1,
+    "t_b": 1.8e-07,
+    "t_d": 8e-08,
+    "D_max": 0.85,
+    "ramp": {
+      "shape": "exponential",
+      "V_rpk": 0.768,
+      "tau_r": 2.2e-06
+    },
+    "beta": 0.06666666666666667,
+    "V_ref": 2.5,
+    "comp": {
+      "omega_i": 36000.0,
+      "omega_z": 7000.0,
+      "omega_p": 160000.0
+    },
+    "sweep": {
+      "parameter": "V_in",
+      "start": 12.0,
+      "end": 5.7
+    },
+    "start_pattern": "CCM"
+  },
+  "start_orbit": {
+    "pattern": "CCM",
+    "on_time_fraction": 0.676726259391855,
+    "i_L_at_clock": 3.692233815701079,
+    "v_C_at_clock": 35.69374518517692,
+    "v_c_at_clock": 1.254669798580342,
+    "multipliers": [
+      [
+        0.957308021370578,
+        0.0
+      ],
+      [
+        0.9500209613567454,
+        0.0
+      ],
+      [
+        0.5723073820343185,
+        0.0
+      ],
+      [
+        -0.306638447739062,
+        0.0
+      ]
+    ]
+  },
+  "first_stability_change": null,
+  "borders": [
+    [
+      "max_duty",
+      5.9097510141009915,
+      0.986966975518696,
+      0.9888639305953832
+    ]
+  ],
+  "verification": {
+    "separation": {
+      "case_id": "h10",
+      "type": "null",
+      "min_border_dist_in_tols": null,
+      "d_rho_dp": null,
+      "border_margin_before": 0.013033024481303945,
+      "border_margin_after": 0.011136069404616755,
+      "min_comp_slope_v_per_s": 131619.72797705483
+    },
+    "uniqueness": {
+      "case_id": "h10",
+      "newton_seeds_total": 200,
+      "newton_converged_to_unique_orbit": 200,
+      "newton_converged_to_other_orbit": 0,
+      "start_stable": true,
+      "sim_trajectories_converged": "50/50",
+      "max_real_multiplier_along_sweep": 0.9860975442628619,
+      "no_fold_along_sweep": true
+    },
+    "realism": {
+      "case_id": "h10",
+      "nom_efficiency_pct": 96.01833804819213,
+      "nom_i_in_avg_A": 5.017397319511821,
+      "nom_iL_pp_ripple_pct": 52.77705300797559,
+      "nom_vC_ripple_pct": 0.1805630730443505,
+      "nom_vo_pp_ripple_pct": 0.7974863154476757,
+      "nom_peak_switch_current_A": 6.3402682586383605,
+      "sweep_vc_min_V": 1.254669798580342,
+      "sweep_vc_max_V": 2.687067413422436,
+      "sweep_max_clock_iL_A": 9.791133376941028
+    }
+  }
+}

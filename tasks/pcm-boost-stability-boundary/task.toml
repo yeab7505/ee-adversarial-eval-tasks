@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = ["/root/solver/pcm.py"]
+
+[task]
+name = "pcm-boost-stability-boundary"
+description = "Write a program that computes the periodic steady state, Floquet multipliers, and first stability change along a one-parameter sweep of a non-ideal peak-current-mode (PCM) boost DC-DC converter with leading-edge blanking, comparator propagation delay, a maximum-duty clamp, an exponential slope-compensation ramp, capacitor ESR, discontinuous conduction, and Type-II feedback compensation, across 12 evaluation cases."
+version = "1.0.0"
+authors = [{ name = "Yeabsira Tariku" }]
+keywords = ["power-electronics", "peak-current-mode-control", "boost-converter", "floquet-multipliers", "border-collision", "switched-dynamical-systems", "dc-dc-converter", "electrical-engineering"]
+
+[metadata]
+domain = "engineering-sciences"
+category = "electrical-engineering"
+subcategory = "power electronics and switched hybrid dynamical systems"
+reward_type = "binary"
+source = "Written by PhD annotators"
+public_overlap = "None"
+
+[environment]
+network_mode = "public"
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+mcp_servers = []
+
+[agent]
+timeout_sec = 18000
+network_mode = "public"
+
+[verifier]
+timeout_sec = 7200
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096

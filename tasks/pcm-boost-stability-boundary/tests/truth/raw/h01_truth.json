@@ -1,0 +1,117 @@
+{
+  "case_id": "h01",
+  "config": {
+    "case_id": "h01",
+    "f_s": 150000.0,
+    "L": 4.7e-05,
+    "r_L": 0.04,
+    "r_ds": 0.03,
+    "V_D": 0.6,
+    "r_D": 0.03,
+    "C": 4.7e-05,
+    "r_C": 0.06,
+    "R_load": 18.0,
+    "V_in": 20.0,
+    "R_i": 0.05,
+    "t_b": 8e-08,
+    "t_d": 3e-08,
+    "D_max": 0.94,
+    "ramp": {
+      "shape": "exponential",
+      "V_rpk": 0.2,
+      "tau_r": 2e-06
+    },
+    "beta": 0.06944444444444445,
+    "V_ref": 2.5,
+    "comp": {
+      "omega_i": 60000.0,
+      "omega_z": 4000.0,
+      "omega_p": 200000.0
+    },
+    "sweep": {
+      "parameter": "R_load",
+      "start": 18.0,
+      "end": 70.0
+    },
+    "start_pattern": "CCM"
+  },
+  "start_orbit": {
+    "pattern": "CCM",
+    "on_time_fraction": 0.4597657689902887,
+    "i_L_at_clock": 3.0419741240025266,
+    "v_C_at_clock": 35.898537441143056,
+    "v_c_at_clock": 0.29941764451106995,
+    "multipliers": [
+      [
+        0.870717275067714,
+        1.9802098511868629
+      ],
+      [
+        0.870717275067714,
+        -1.9802098511868629
+      ],
+      [
+        0.9736516444210311,
+        0.0
+      ],
+      [
+        0.12015822715929561,
+        0.0
+      ]
+    ]
+  },
+  "first_stability_change": {
+    "parameter_value": 62.333720050226596,
+    "direction": "gain",
+    "mechanism": "neimark_sacker",
+    "border": null,
+    "critical_multipliers": [
+      [
+        0.2534637768795124,
+        0.9673448784223699
+      ],
+      [
+        0.2534637768795124,
+        -0.9673448784223699
+      ]
+    ],
+    "oscillation_frequency_hz": 31382.260095888952,
+    "spectral_radius_before": null,
+    "spectral_radius_after": null
+  },
+  "borders": [],
+  "verification": {
+    "separation": {
+      "case_id": "h01",
+      "type": "neimark_sacker",
+      "min_border_dist_in_tols": Infinity,
+      "d_rho_dp": 0.00437199838305158,
+      "dlam_dp_times_tol": 0.0005472666923004257,
+      "border_margin_before": null,
+      "border_margin_after": null,
+      "min_comp_slope_v_per_s": 12882.355878829985
+    },
+    "uniqueness": {
+      "case_id": "h01",
+      "newton_seeds_total": 200,
+      "newton_converged_to_unique_orbit": 67,
+      "newton_converged_to_other_orbit": 0,
+      "start_stable": false,
+      "sim_trajectories_converged": "N/A (unstable start)",
+      "max_real_multiplier_along_sweep": 0.9736516444210311,
+      "no_fold_along_sweep": true
+    },
+    "realism": {
+      "case_id": "h01",
+      "nom_efficiency_pct": 96.80120795239286,
+      "nom_i_in_avg_A": 3.6658219772850362,
+      "nom_iL_pp_ripple_pct": 35.01025058498775,
+      "nom_vC_ripple_pct": 0.3598971550425333,
+      "nom_vo_pp_ripple_pct": 0.8648881199339513,
+      "nom_peak_switch_current_A": 4.30744074561386,
+      "sweep_vc_min_V": 0.21868135793792537,
+      "sweep_vc_max_V": 0.29941764451106995,
+      "sweep_max_clock_iL_A": 3.0419741240025266
+    }
+  }
+}

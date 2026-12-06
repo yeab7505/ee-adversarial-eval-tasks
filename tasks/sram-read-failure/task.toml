@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = ["/root/results/solve.py"]
+
+[task]
+name = "sram-read-failure"
+description = "Compute the exact read-access and read-upset probabilities of an SRAM column under transistor threshold mismatch at three sense times, each with its minimum-norm failure point, to 0.01 equivalent sigma."
+version = "1.0.0"
+authors = [{ name = "Yeabsira Tariku" }]
+keywords = ["sram", "high-sigma-yield", "rare-event-probability", "electrical-engineering"]
+
+[metadata]
+domain = "engineering-sciences"
+category = "electrical-engineering"
+subcategory = "Memory circuit design and statistical yield analysis"
+reward_type = "binary"
+source = "Written by PhD annotators"
+public_overlap = "None"
+
+[environment]
+network_mode = "public"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+mcp_servers = []
+
+[agent]
+timeout_sec = 18000
+network_mode = "public"
+
+[verifier]
+timeout_sec = 4500
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096

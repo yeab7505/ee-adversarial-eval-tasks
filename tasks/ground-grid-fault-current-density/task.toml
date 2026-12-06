@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = ["/root/results/solve.py"]
+
+[task]
+name = "ground-grid-fault-current-density"
+description = "Bound the worst-case fault current density of every conductor of a degraded substation ground grid (failed joints, corrosion section loss) over all grid conditions consistent with riser-to-riser integrity resistance measurements, with witness conditions, and report, for every conductor whose joints the test cannot clear, a consistent condition in which that conductor is disconnected (the excavation dig list)."
+version = "1.1.0"
+authors = [{ name = "Yeabsira Tariku" }]
+keywords = ["substation-grounding", "ground-grid-integrity", "fault-current", "set-membership-certification", "resistor-networks", "electrical-engineering"]
+
+[metadata]
+domain = "engineering-sciences"
+category = "electrical-engineering"
+subcategory = "substation-grounding"
+reward_type = "binary"
+source = "Written by PhD annotators"
+public_overlap = "None"
+
+[environment]
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+mcp_servers = []
+
+[agent]
+timeout_sec = 18000
+network_mode = "public"
+
+[verifier]
+timeout_sec = 9000
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096

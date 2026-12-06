@@ -1,0 +1,184 @@
+{
+ "cases": {
+  "col_pub_01": {
+   "read_access": [
+    {
+     "sense_time_ns": 0.987,
+     "probability": 2.4773649695826235e-09,
+     "beta_eq": 5.8486854620522735,
+     "beta_star": 5.819144163405216,
+     "family_k": 0,
+     "beta_no_outlier": 5.819144163405216,
+     "beta_best_outlier": null,
+     "share_outlier_below_m3p5": 0.2395461548950807
+    },
+    {
+     "sense_time_ns": 1.329,
+     "probability": 2.0739201234519324e-10,
+     "beta_eq": 6.248360281876585,
+     "beta_star": 6.806966600148564,
+     "family_k": 0,
+     "beta_no_outlier": 6.806966600148564,
+     "beta_best_outlier": 7.032676390218898,
+     "share_outlier_below_m3p5": 0.9860209904371762
+    },
+    {
+     "sense_time_ns": 1.824,
+     "probability": 1.0982764049744515e-10,
+     "beta_eq": 6.346929111514123,
+     "beta_star": 7.113118206479655,
+     "family_k": 1,
+     "beta_no_outlier": 7.774090542416323,
+     "beta_best_outlier": 7.113118206479655,
+     "share_outlier_below_m3p5": 0.9999401041818609
+    }
+   ],
+   "read_upset": {
+    "probability": 1.4525555209522562e-09,
+    "beta_eq": 5.936872108547736,
+    "beta_star": 6.0010919574652775,
+    "design_point_selected": [
+     -3.477641151746479,
+     2.904320390753302,
+     2.2346470532239606,
+     -3.2388875122495238
+    ]
+   }
+  },
+  "col_lot_01": {
+   "read_access": [
+    {
+     "sense_time_ns": 0.438,
+     "probability": 1.650061916153446e-08,
+     "beta_eq": 5.524719520360952,
+     "beta_star": 5.5501568229807585,
+     "family_k": 0,
+     "beta_no_outlier": 5.5501568229807585,
+     "beta_best_outlier": null,
+     "share_outlier_below_m3p5": 0.0681889650024935
+    },
+    {
+     "sense_time_ns": 0.596,
+     "probability": 8.460356307530017e-11,
+     "beta_eq": 6.386967911545229,
+     "beta_star": 6.613611108939119,
+     "family_k": 0,
+     "beta_no_outlier": 6.613611108939119,
+     "beta_best_outlier": null,
+     "share_outlier_below_m3p5": 0.7388349447354381
+    },
+    {
+     "sense_time_ns": 0.84,
+     "probability": 2.840271274437858e-11,
+     "beta_eq": 6.551910921819443,
+     "beta_star": 7.2448520223805986,
+     "family_k": 1,
+     "beta_no_outlier": 7.714333366660746,
+     "beta_best_outlier": 7.2448520223805986,
+     "share_outlier_below_m3p5": 0.999609384262948
+    }
+   ],
+   "read_upset": {
+    "probability": 7.421396467973344e-10,
+    "beta_eq": 6.046063159398702,
+    "beta_star": 6.1046229728035435,
+    "design_point_selected": [
+     -3.6473837196716485,
+     3.2626675459721293,
+     2.2430272239889053,
+     -2.878687721594652
+    ]
+   }
+  },
+  "col_lot_02": {
+   "read_access": [
+    {
+     "sense_time_ns": 0.477,
+     "probability": 6.552305614059381e-09,
+     "beta_eq": 5.684695271667734,
+     "beta_star": 5.531702332749747,
+     "family_k": 0,
+     "beta_no_outlier": 5.531702332749747,
+     "beta_best_outlier": null,
+     "share_outlier_below_m3p5": 0.4570669821731199
+    },
+    {
+     "sense_time_ns": 0.642,
+     "probability": 1.374770103490654e-09,
+     "beta_eq": 5.9458928197060885,
+     "beta_star": 6.64424218479392,
+     "family_k": 1,
+     "beta_no_outlier": 6.72235995438068,
+     "beta_best_outlier": 6.64424218479392,
+     "share_outlier_below_m3p5": 0.999106745424673
+    },
+    {
+     "sense_time_ns": 0.908,
+     "probability": 7.868553767744492e-10,
+     "beta_eq": 6.03662477569656,
+     "beta_star": 6.722636306753266,
+     "family_k": 1,
+     "beta_no_outlier": 8.041248162846415,
+     "beta_best_outlier": 6.722636306753266,
+     "share_outlier_below_m3p5": 0.9999959475432204
+    }
+   ],
+   "read_upset": {
+    "probability": 3.131497813278646e-10,
+    "beta_eq": 6.183665626668214,
+    "beta_star": 6.2329744572837225,
+    "design_point_selected": [
+     -3.528171166996728,
+     2.3781590881461647,
+     2.60175336545922,
+     -3.7386117180463776
+    ]
+   }
+  },
+  "col_lot_03": {
+   "read_access": [
+    {
+     "sense_time_ns": 0.478,
+     "probability": 2.3503341018887566e-08,
+     "beta_eq": 5.462276627773864,
+     "beta_star": 5.526110054528337,
+     "family_k": 0,
+     "beta_no_outlier": 5.526110054528337,
+     "beta_best_outlier": null,
+     "share_outlier_below_m3p5": 0.1599851093616942
+    },
+    {
+     "sense_time_ns": 0.69,
+     "probability": 4.5061865699050964e-10,
+     "beta_eq": 6.125985998821406,
+     "beta_star": 6.915137275575707,
+     "family_k": 1,
+     "beta_no_outlier": 7.0187941863534835,
+     "beta_best_outlier": 6.915137275575707,
+     "share_outlier_below_m3p5": 0.9956171695203525
+    },
+    {
+     "sense_time_ns": 0.945,
+     "probability": 2.223465161208585e-10,
+     "beta_eq": 6.237473984617,
+     "beta_star": 7.005227074165395,
+     "family_k": 1,
+     "beta_no_outlier": 8.251598017819806,
+     "beta_best_outlier": 7.005227074165395,
+     "share_outlier_below_m3p5": 0.999867624733772
+    }
+   ],
+   "read_upset": {
+    "probability": 4.455684245435903e-10,
+    "beta_eq": 6.1277800023294065,
+    "beta_star": 6.189783173359506,
+    "design_point_selected": [
+     -3.025899341127066,
+     2.846439708040817,
+     2.1449823350148916,
+     -4.056375313199437
+    ]
+   }
+  }
+ }
+}

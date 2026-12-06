@@ -1,0 +1,971 @@
+{
+  "generated_by": "tests/generate_data.py (exact piecewise-affine saltation oracle cross-checked against adaptive DOP853 ODE + finite-difference Jacobian)",
+  "cases": [
+    {
+      "name": "h01",
+      "public": false,
+      "input": {
+        "case_id": "h01",
+        "f_s": 150000.0,
+        "L": 4.7e-05,
+        "r_L": 0.04,
+        "r_ds": 0.03,
+        "V_D": 0.6,
+        "r_D": 0.03,
+        "C": 4.7e-05,
+        "r_C": 0.06,
+        "R_load": 18.0,
+        "V_in": 20.0,
+        "R_i": 0.05,
+        "t_b": 8e-08,
+        "t_d": 3e-08,
+        "D_max": 0.94,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.2,
+          "tau_r": 2e-06
+        },
+        "beta": 0.06944444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 60000.0,
+          "omega_z": 4000.0,
+          "omega_p": 200000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 18.0,
+          "end": 70.0
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h01",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.4597657689902887,
+          "i_L_at_clock": 3.0419741240025266,
+          "v_C_at_clock": 35.898537441143056,
+          "v_c_at_clock": 0.29941764451106995,
+          "multipliers": [
+            [
+              0.870717275067714,
+              1.9802098511868629
+            ],
+            [
+              0.870717275067714,
+              -1.9802098511868629
+            ],
+            [
+              0.9736516444210311,
+              0.0
+            ],
+            [
+              0.12015822715929561,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 62.333720050226596,
+          "direction": "gain",
+          "mechanism": "neimark_sacker",
+          "border": null,
+          "critical_multipliers": [
+            [
+              0.2534637768795124,
+              0.9673448784223699
+            ],
+            [
+              0.2534637768795124,
+              -0.9673448784223699
+            ]
+          ],
+          "oscillation_frequency_hz": 31382.260095888952,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h02",
+      "public": false,
+      "input": {
+        "case_id": "h02",
+        "f_s": 150000.0,
+        "L": 1.624e-05,
+        "r_L": 0.04,
+        "r_ds": 0.03,
+        "V_D": 0.6,
+        "r_D": 0.03,
+        "C": 0.000550635,
+        "r_C": 0.06,
+        "R_load": 18.0,
+        "V_in": 13.487176,
+        "R_i": 0.05,
+        "t_b": 8e-08,
+        "t_d": 1.5e-07,
+        "D_max": 0.94,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.3,
+          "tau_r": 2e-06
+        },
+        "beta": 0.06944444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 70000.0,
+          "omega_z": 4000.0,
+          "omega_p": 200000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 18.0,
+          "end": 350.0
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h02",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.6419075509022081,
+          "i_L_at_clock": 3.8281431190910205,
+          "v_C_at_clock": 35.771448257452704,
+          "v_c_at_clock": 0.5147940981872996,
+          "multipliers": [
+            [
+              -0.9999491937182474,
+              0.0
+            ],
+            [
+              0.9689571244916694,
+              0.0
+            ],
+            [
+              0.9295566039222019,
+              0.0
+            ],
+            [
+              -0.24704576735890849,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 18.147047210381526,
+          "direction": "loss",
+          "mechanism": "period_doubling",
+          "border": null,
+          "critical_multipliers": [
+            [
+              -0.9999999999999539,
+              0.0
+            ]
+          ],
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h03",
+      "public": false,
+      "input": {
+        "case_id": "h03",
+        "f_s": 250000.0,
+        "L": 3.3e-05,
+        "r_L": 0.024,
+        "r_ds": 0.016,
+        "V_D": 0.48,
+        "r_D": 0.022,
+        "C": 4.7e-05,
+        "r_C": 0.02,
+        "R_load": 20.0,
+        "V_in": 10.5,
+        "R_i": 0.08,
+        "t_b": 1.6e-07,
+        "t_d": 7.5e-08,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.35,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06694444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 44000.0,
+          "omega_z": 5000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "V_rpk",
+          "start": 0.35,
+          "end": 0.95
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h03",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.7251223985487688,
+          "i_L_at_clock": 6.209800330331474,
+          "v_C_at_clock": 36.66791870533368,
+          "v_c_at_clock": 0.8591224334014392,
+          "multipliers": [
+            [
+              0.9427294606802379,
+              0.3040344841531294
+            ],
+            [
+              0.9427294606802379,
+              -0.3040344841531294
+            ],
+            [
+              0.9795785138395767,
+              0.0
+            ],
+            [
+              -0.06095065341654886,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 0.5881383525432688,
+          "direction": "loss",
+          "mechanism": "neimark_sacker",
+          "border": null,
+          "critical_multipliers": [
+            [
+              0.9608795518749338,
+              0.2769665806349633
+            ],
+            [
+              0.9608795518749338,
+              -0.2769665806349633
+            ]
+          ],
+          "oscillation_frequency_hz": 11166.141579547646,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h04",
+      "public": false,
+      "input": {
+        "case_id": "h04",
+        "f_s": 250000.0,
+        "L": 1.2e-05,
+        "r_L": 0.03,
+        "r_ds": 0.022,
+        "V_D": 0.48,
+        "r_D": 0.025,
+        "C": 6.8e-05,
+        "r_C": 0.045,
+        "R_load": 22.0,
+        "V_in": 12.0,
+        "R_i": 0.1,
+        "t_b": 1.8e-07,
+        "t_d": 8e-08,
+        "D_max": 0.85,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.742,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06666666666666667,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 36000.0,
+          "omega_z": 7000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "V_in",
+          "start": 12.0,
+          "end": 5.7
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h04",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.6770088105243403,
+          "i_L_at_clock": 3.700342688808309,
+          "v_C_at_clock": 35.72381624543948,
+          "v_c_at_clock": 1.2340722470835406,
+          "multipliers": [
+            [
+              0.9569377457019087,
+              0.0
+            ],
+            [
+              0.9505545382063679,
+              0.0
+            ],
+            [
+              0.5717813556357454,
+              0.0
+            ],
+            [
+              -0.3339046029078011,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 6.148425171331904,
+          "direction": "loss",
+          "mechanism": "period_doubling",
+          "border": null,
+          "critical_multipliers": [
+            [
+              -0.9999999999999729,
+              0.0
+            ]
+          ],
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h05",
+      "public": false,
+      "input": {
+        "case_id": "h05",
+        "f_s": 250000.0,
+        "L": 1.2e-05,
+        "r_L": 0.03,
+        "r_ds": 0.022,
+        "V_D": 0.48,
+        "r_D": 0.025,
+        "C": 6.8e-05,
+        "r_C": 0.045,
+        "R_load": 22.0,
+        "V_in": 6.6,
+        "R_i": 0.1,
+        "t_b": 1.8e-07,
+        "t_d": 8e-08,
+        "D_max": 0.85,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.65,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06666666666666667,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 36000.0,
+          "omega_z": 7000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "V_in",
+          "start": 6.6,
+          "end": 5.7
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h05",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.8303038851789687,
+          "i_L_at_clock": 8.569307714863656,
+          "v_C_at_clock": 35.1858035471561,
+          "v_c_at_clock": 1.6073641130431824,
+          "multipliers": [
+            [
+              -1.1129132992908035,
+              0.0
+            ],
+            [
+              0.9722683918193189,
+              0.019225228199356067
+            ],
+            [
+              0.9722683918193189,
+              -0.019225228199356067
+            ],
+            [
+              0.5680742853051077,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 5.935372173605565,
+          "direction": "gain",
+          "mechanism": "border_collision",
+          "border": "max_duty",
+          "critical_multipliers": null,
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": 1.227790559730522,
+          "spectral_radius_after": 0.9888639305953832
+        }
+      }
+    },
+    {
+      "name": "h06",
+      "public": false,
+      "input": {
+        "case_id": "h06",
+        "f_s": 250000.0,
+        "L": 2.2e-05,
+        "r_L": 0.024,
+        "r_ds": 0.016,
+        "V_D": 0.48,
+        "r_D": 0.022,
+        "C": 4.7e-05,
+        "r_C": 0.025,
+        "R_load": 20.0,
+        "V_in": 12.0,
+        "R_i": 0.08,
+        "t_b": 1.6e-07,
+        "t_d": 7.5e-08,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.55,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06694444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 48000.0,
+          "omega_z": 5000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "V_in",
+          "start": 12.0,
+          "end": 6.2
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h06",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.6836760359090505,
+          "i_L_at_clock": 5.051965190637597,
+          "v_C_at_clock": 36.640852071970116,
+          "v_c_at_clock": 0.9657557067124442,
+          "multipliers": [
+            [
+              0.9797273949275636,
+              0.0
+            ],
+            [
+              0.8488404344016995,
+              0.2976073967267997
+            ],
+            [
+              0.8488404344016995,
+              -0.2976073967267997
+            ],
+            [
+              0.019204604377195063,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 7.353232141890004,
+          "direction": "loss",
+          "mechanism": "neimark_sacker",
+          "border": null,
+          "critical_multipliers": [
+            [
+              0.9615922088380455,
+              0.2744821012415898
+            ],
+            [
+              0.9615922088380455,
+              -0.2744821012415898
+            ]
+          ],
+          "oscillation_frequency_hz": 11063.30080851165,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h07",
+      "public": false,
+      "input": {
+        "case_id": "h07",
+        "f_s": 250000.0,
+        "L": 2.2e-05,
+        "r_L": 0.028,
+        "r_ds": 0.018,
+        "V_D": 0.48,
+        "r_D": 0.024,
+        "C": 0.0001,
+        "r_C": 0.04,
+        "R_load": 30.0,
+        "V_in": 12.0,
+        "R_i": 0.12,
+        "t_b": 1.6e-07,
+        "t_d": 7.5e-08,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.16,
+          "tau_r": 1.6e-06
+        },
+        "beta": 0.06694444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 28000.0,
+          "omega_z": 6000.0,
+          "omega_p": 150000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 30.0,
+          "end": 190.0
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h07",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.6792641549801404,
+          "i_L_at_clock": 3.039366957928091,
+          "v_C_at_clock": 36.283226746792394,
+          "v_c_at_clock": 0.6700394662553734,
+          "multipliers": [
+            [
+              -1.3297831505946078,
+              0.0
+            ],
+            [
+              0.9752542624303897,
+              0.016204133313867945
+            ],
+            [
+              0.9752542624303897,
+              -0.016204133313867945
+            ],
+            [
+              0.5643932452535853,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 155.6855902202949,
+          "direction": "gain",
+          "mechanism": "border_collision",
+          "border": "dcm",
+          "critical_multipliers": null,
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": 1.364238810249366,
+          "spectral_radius_after": 0.9809981407900098
+        }
+      }
+    },
+    {
+      "name": "h08",
+      "public": false,
+      "input": {
+        "case_id": "h08",
+        "f_s": 250000.0,
+        "L": 2.2e-05,
+        "r_L": 0.024,
+        "r_ds": 0.016,
+        "V_D": 0.48,
+        "r_D": 0.022,
+        "C": 0.0001,
+        "r_C": 0.04,
+        "R_load": 200.0,
+        "V_in": 12.0,
+        "R_i": 0.12,
+        "t_b": 1.6e-07,
+        "t_d": 7.5e-08,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.21,
+          "tau_r": 1.6e-06
+        },
+        "beta": 0.06694444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 28000.0,
+          "omega_z": 6000.0,
+          "omega_p": 150000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 200.0,
+          "end": 35.0
+        },
+        "start_pattern": "DCM"
+      },
+      "reference": {
+        "case_id": "h08",
+        "start_orbit": {
+          "pattern": "DCM",
+          "on_time_fraction": 0.5986341677105701,
+          "i_L_at_clock": 0.0,
+          "v_C_at_clock": 36.82398758531694,
+          "v_c_at_clock": 0.3257675509226428,
+          "multipliers": [
+            [
+              0.9839515830511121,
+              0.014785373740526866
+            ],
+            [
+              0.9839515830511121,
+              -0.014785373740526866
+            ],
+            [
+              0.5544788355279217,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 155.1378328418504,
+          "direction": "loss",
+          "mechanism": "border_collision",
+          "border": "dcm",
+          "critical_multipliers": null,
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": 0.9818928314271652,
+          "spectral_radius_after": 1.190530537867236
+        }
+      }
+    },
+    {
+      "name": "h09",
+      "public": false,
+      "input": {
+        "case_id": "h09",
+        "f_s": 250000.0,
+        "L": 1.2e-05,
+        "r_L": 0.024,
+        "r_ds": 0.016,
+        "V_D": 0.48,
+        "r_D": 0.022,
+        "C": 4.7e-05,
+        "r_C": 0.015,
+        "R_load": 22.0,
+        "V_in": 32.2,
+        "R_i": 0.05,
+        "t_b": 3e-07,
+        "t_d": 1.2e-07,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.95,
+          "tau_r": 1.2e-06
+        },
+        "beta": 0.06666666666666667,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 68000.0,
+          "omega_z": 6200.0,
+          "omega_p": 150000.0
+        },
+        "sweep": {
+          "parameter": "V_in",
+          "start": 32.2,
+          "end": 33.92
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h09",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.14788831821628892,
+          "i_L_at_clock": 1.1943222072385682,
+          "v_C_at_clock": 37.20007064730868,
+          "v_c_at_clock": 0.4413259598664207,
+          "multipliers": [
+            [
+              0.9153444500600262,
+              0.43590326121773026
+            ],
+            [
+              0.9153444500600262,
+              -0.43590326121773026
+            ],
+            [
+              0.9761794028162759,
+              0.0
+            ],
+            [
+              0.40953516499180376,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 33.88252009914687,
+          "direction": "gain",
+          "mechanism": "border_collision",
+          "border": "min_on",
+          "critical_multipliers": null,
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": 1.0170691982156774,
+          "spectral_radius_after": 0.9883379745599216
+        }
+      }
+    },
+    {
+      "name": "h10",
+      "public": false,
+      "input": {
+        "case_id": "h10",
+        "f_s": 250000.0,
+        "L": 1.2e-05,
+        "r_L": 0.03,
+        "r_ds": 0.022,
+        "V_D": 0.48,
+        "r_D": 0.025,
+        "C": 6.8e-05,
+        "r_C": 0.045,
+        "R_load": 22.0,
+        "V_in": 12.0,
+        "R_i": 0.1,
+        "t_b": 1.8e-07,
+        "t_d": 8e-08,
+        "D_max": 0.85,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.768,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06666666666666667,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 36000.0,
+          "omega_z": 7000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "V_in",
+          "start": 12.0,
+          "end": 5.7
+        },
+        "start_pattern": "CCM"
+      },
+      "reference": {
+        "case_id": "h10",
+        "start_orbit": {
+          "pattern": "CCM",
+          "on_time_fraction": 0.676726259391855,
+          "i_L_at_clock": 3.692233815701079,
+          "v_C_at_clock": 35.69374518517692,
+          "v_c_at_clock": 1.254669798580342,
+          "multipliers": [
+            [
+              0.957308021370578,
+              0.0
+            ],
+            [
+              0.9500209613567454,
+              0.0
+            ],
+            [
+              0.5723073820343185,
+              0.0
+            ],
+            [
+              -0.306638447739062,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": null
+      }
+    },
+    {
+      "name": "h11",
+      "public": false,
+      "input": {
+        "case_id": "h11",
+        "f_s": 150000.0,
+        "L": 2.66e-05,
+        "r_L": 0.04,
+        "r_ds": 0.03,
+        "V_D": 0.6,
+        "r_D": 0.03,
+        "C": 0.000571348,
+        "r_C": 0.06,
+        "R_load": 350.0,
+        "V_in": 13.869134,
+        "R_i": 0.05,
+        "t_b": 8e-08,
+        "t_d": 1.5e-07,
+        "D_max": 0.94,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.1758,
+          "tau_r": 2e-06
+        },
+        "beta": 0.06944444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 70000.0,
+          "omega_z": 4000.0,
+          "omega_p": 200000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 350.0,
+          "end": 18.0
+        },
+        "start_pattern": "DCM"
+      },
+      "reference": {
+        "case_id": "h11",
+        "start_orbit": {
+          "pattern": "DCM",
+          "on_time_fraction": 0.31216137677899003,
+          "i_L_at_clock": 0.0,
+          "v_C_at_clock": 35.934217329541646,
+          "v_c_at_clock": 0.16105406173884215,
+          "multipliers": [
+            [
+              0.9816949713313908,
+              0.015582438236078494
+            ],
+            [
+              0.9816949713313908,
+              -0.015582438236078494
+            ],
+            [
+              0.21185988391307703,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 18.7775071734479,
+          "direction": "loss",
+          "mechanism": "period_doubling",
+          "border": null,
+          "critical_multipliers": [
+            [
+              -0.9999999999999698,
+              0.0
+            ]
+          ],
+          "oscillation_frequency_hz": null,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    },
+    {
+      "name": "h12",
+      "public": false,
+      "input": {
+        "case_id": "h12",
+        "f_s": 250000.0,
+        "L": 2.2e-05,
+        "r_L": 0.024,
+        "r_ds": 0.016,
+        "V_D": 0.48,
+        "r_D": 0.022,
+        "C": 4.7e-05,
+        "r_C": 0.025,
+        "R_load": 340.0,
+        "V_in": 8.0,
+        "R_i": 0.08,
+        "t_b": 1.6e-07,
+        "t_d": 7.5e-08,
+        "D_max": 0.88,
+        "ramp": {
+          "shape": "exponential",
+          "V_rpk": 0.55,
+          "tau_r": 2.2e-06
+        },
+        "beta": 0.06694444444444445,
+        "V_ref": 2.5,
+        "comp": {
+          "omega_i": 58000.0,
+          "omega_z": 5000.0,
+          "omega_p": 160000.0
+        },
+        "sweep": {
+          "parameter": "R_load",
+          "start": 340.0,
+          "end": 18.0
+        },
+        "start_pattern": "DCM"
+      },
+      "reference": {
+        "case_id": "h12",
+        "start_orbit": {
+          "pattern": "DCM",
+          "on_time_fraction": 0.7447482829805094,
+          "i_L_at_clock": 0.0,
+          "v_C_at_clock": 36.98369313274781,
+          "v_c_at_clock": 0.5642894269131082,
+          "multipliers": [
+            [
+              0.97128922214033,
+              0.011089599809614693
+            ],
+            [
+              0.97128922214033,
+              -0.011089599809614693
+            ],
+            [
+              0.555025759240803,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "first_stability_change": {
+          "parameter_value": 22.29006623219537,
+          "direction": "loss",
+          "mechanism": "neimark_sacker",
+          "border": null,
+          "critical_multipliers": [
+            [
+              0.9492644818163032,
+              0.3144788443791836
+            ],
+            [
+              0.9492644818163032,
+              -0.3144788443791836
+            ]
+          ],
+          "oscillation_frequency_hz": 12728.718735888717,
+          "spectral_radius_before": null,
+          "spectral_radius_after": null
+        }
+      }
+    }
+  ]
+}

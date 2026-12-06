@@ -1,0 +1,40 @@
+schema_version = "1.4"
+
+artifacts = ["/root/results/solve.py"]
+
+[task]
+name = "impulse-front-time-envelope"
+description = "Identify the single-stage equivalent circuit of a lightning impulse generator and the response time of its resistive divider from bounded-error divider records of reduced-level shots with unknown firing delays, forecast the peak voltage and the IEC front time at the test object for a full-level shot with added load, and report the smallest and largest forecast, with models, over every record-consistent circuit."
+version = "1.0.1"
+authors = [{ name = "Yeabsira Tariku" }]
+keywords = ["high-voltage-testing", "lightning-impulse", "impulse-generator", "voltage-divider", "front-time", "set-membership-estimation", "system-identification", "electrical-engineering"]
+
+[metadata]
+domain = "engineering-sciences"
+category = "electrical-engineering"
+subcategory = "high-voltage-impulse-testing"
+reward_type = "binary"
+source = "Written by PhD annotators"
+public_overlap = "None"
+
+[environment]
+network_mode = "public"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+mcp_servers = []
+
+[agent]
+timeout_sec = 18000
+network_mode = "public"
+
+[verifier]
+timeout_sec = 4800
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096

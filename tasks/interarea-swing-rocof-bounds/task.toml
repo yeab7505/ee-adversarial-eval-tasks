@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+artifacts = ["/root/results/solve.py"]
+
+[task]
+name = "interarea-swing-rocof-bounds"
+description = "Identify the tie-line synchronising coefficients of a ten-area power system from a bounded-error probing frequency response recorded by a PMU in a neighbouring area, report the peak 500 ms rate of change of frequency in every area after a generator trip, and certify lower and upper bounds on each, with witnesses, over every system the probing measurement admits."
+version = "1.0.0"
+keywords = ["inter-area-oscillation", "rate-of-change-of-frequency", "probing-signal", "phasor-measurement-unit", "set-membership-estimation", "electrical-engineering"]
+
+[metadata]
+domain = "engineering-sciences"
+category = "electrical-engineering"
+subcategory = "Power system dynamics and frequency stability"
+reward_type = "binary"
+source = "Written by PhD annotators"
+public_overlap = "None"
+
+[environment]
+network_mode = "public"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+mcp_servers = []
+
+[agent]
+timeout_sec = 18000
+network_mode = "public"
+
+[verifier]
+timeout_sec = 9000
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
