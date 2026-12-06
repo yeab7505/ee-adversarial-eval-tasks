@@ -49,6 +49,7 @@ Paths inside a task (for example `/app` or `/root/results`) follow that task's `
 
 - Data are synthetic, generated from stated equations, so the truth is known by construction.
 - Task READMEs record cheat trials: wrong-route solvers written to imitate model shortcuts, each shown to fail.
+- Write-up: [Why AI models fail electrical engineering problems](BLOG.md), five failure modes with numbers from these tasks.
 - QA tooling used while building these: [eval-task-qa-tools](https://github.com/yeab7505/eval-task-qa-tools).
 
 ## License
